@@ -1,0 +1,841 @@
+:root {
+	--yellow: #F8F200;
+	--light-blue: #52bedc;
+	--grey: #737373;
+	--light-grey: #777777;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: "Archangelsk";
+	font-weight: 400;
+	overflow-x:hidden;
+}
+
+a {
+	text-decoration: none;
+	cursor: pointer;
+}
+
+ul {
+	list-style: none;
+}
+
+/*Homer let the barts out out out out😱😱😱He open up the door!!😶‍🌫️👍😒*/
+
+input[type="checkbox"] {
+	appearance: none;
+	background-color: black;
+	accent-color: black;
+	border: 1px solid var(--light-grey);
+	width: 15px;
+	height: 14px;
+	border-radius: 0;
+	cursor: pointer;
+}
+
+input[type="checkbox"]:checked {
+	background-image: url(images/checkbox.svg);
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+[class*="__container"] {
+	margin: auto;
+	max-width: 1280px;
+}
+
+.blue-span {
+	font-weight: 700;
+	color: var(--light-blue);
+}
+
+.header {
+	display: flex;
+	justify-content: center;
+}
+
+.header__container {
+	padding-top: 20px;
+	position: fixed;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+	max-height: 74px;
+	z-index: 67;
+}
+
+.header__list {
+	display: flex;
+	gap: 40px;
+}
+
+.hero {
+	position: relative;
+	aspect-ratio: 1920 / 1000;
+}
+
+.hero__container {
+	display: flex;
+	height: 100%;
+}
+
+.hero__box {
+	display: flex;
+	justify-content: center;
+	background: var(--yellow);
+	width: 624px;
+	height: 200px;
+	padding-block: 70px;
+	clip-path: polygon(
+        60px 0,              
+        100% 0,              
+        100% calc(100% - 60px), 
+        calc(100% - 60px) 100%, 
+        0 100%,              
+        0 60px               
+    );
+    margin-left: auto;
+    margin-top: auto;
+}
+
+.hero__content {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 25px;
+	text-align: left;
+	
+}
+
+.hero__image {
+	position: absolute;
+	z-index: -1;
+	width: 100%;
+}
+
+
+.hero__title,
+.about__title,
+.console__title h2 {
+	font-size: 62px;
+	font-weight: 400;
+}
+
+.hero__title {
+	max-width: 510px;
+}
+
+.hero__link-more,
+.about__description,
+.console__description,
+.console__drop-zone-title,
+.console__drop-zone-description,
+.console__send,
+.console__checkbox {
+	font-family: "Roboto";
+	font-weight: 700;
+}
+
+.hero__link-more {
+	padding: 19px 50px;
+	background-color: black;
+	color: var(--yellow);
+	max-width: 117px;
+}
+
+
+
+.about {
+
+}
+
+.about__title {
+	font-size: 62px;
+	padding-top: 70px;
+}
+
+.about__description,
+.console__description {
+	font-size: 18px;
+	line-height: 34px;
+	color: var(--grey);
+	font-weight: 400;
+	padding-top: 25px;
+}
+
+
+
+.about__images {
+	padding-top: 70px;
+}
+
+.about__list {
+	display: grid;
+	grid-template-columns: 1fr 1.61304347826087fr;
+	grid-template-rows: repeat(2, 1fr);
+	grid-template-areas: 
+	"china city"
+	"rider city";
+}
+
+.about__list img {
+	width: 100%;
+}
+
+.about__item-china {
+	grid-area: china;
+}
+.about__item-rider {
+	grid-area: rider;
+}
+.about__item-city {
+	grid-area: city;
+}
+.about__item-city-small {
+	display: none;
+	grid-area: city;
+}
+
+.console {
+	padding-top: 70px;
+}
+
+.console__upper-cut {
+	width: 100%;
+	transform: translateY(5px);
+}
+
+.console__bottom-cut {
+	width: 100%;
+	transform: translateY(75px);
+}
+
+.console__content {
+	background-color: black;
+	color: white;
+	padding-bottom: 70px;
+}
+
+.console__title {
+	display: flex;
+}
+
+.console__title img {
+	width: 132px;
+	height: 132px;
+}
+
+.console__title h2 {
+	padding-top: 70px;
+	padding-left: 32px;
+
+}
+
+.console__bottom {
+	position: relative;
+}
+
+.console__description {
+	color: white;
+	padding-bottom: 98px;
+}
+
+.console__images {
+	display: block;
+	position: absolute;
+	top: -21px;
+	right: -108px ;
+}
+
+.console__sign {
+	font-weight: 300;
+	max-width: 460px;
+}
+
+.console__sign .input-zone {
+	display: flex;
+	flex-direction: column;
+}
+
+.console__sign .input-zone input {
+	width: 460px;
+	height: 35px;
+	background-color: black;
+	color: white;
+	border: none;
+	border-bottom: 1px solid var(--light-grey);
+	color: white;
+	font-size: 18px;
+	padding-bottom: 13px;
+}
+
+.console__sign .input-zone input::placeholder {
+	color: white;
+	font-size: 18px;
+
+}
+
+.console__sign .input-zone label {
+	padding-bottom: 35px;
+}
+
+.console__drop-zone {
+	border: 1px dashed var(--light-grey);
+	max-width: 460px;
+	max-height: 120px;
+	cursor: pointer;
+}
+
+.console__drop-zone-input {
+	display: none;
+}
+
+.console__drop-zone-content {
+	padding: 39px 137px;
+	white-space: nowrap;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.console__drop-zone-title {
+	font-size: 18px;
+	border-bottom: 1px solid;
+	font-weight: 300;
+}
+
+.console__drop-zone-description {
+	font-size: 14px;
+	opacity: 0.8;
+}
+
+.console__agree {
+	padding-top: 35px;
+	display: flex;
+	flex-direction: column;
+}
+
+.console__send {
+	color: black;
+	background-color: yellow;
+	padding: 19px 50px;
+	font-size: 18px;
+	font-weight: 700;
+	max-width: 92px;
+	max-height: 21px;
+}
+
+.console__checkbox {
+	font-size: 12px;
+	opacity: 0.8;
+	display: flex;
+	padding-top: 15px;
+	cursor: pointer;
+	max-width: 290px;
+}
+
+.console__checkbox p {
+	padding-left: 10px;
+}
+
+.console__checkbox input {
+	/*border: 1px solid var(--light-grey);
+	background-color: black;
+	aspect-ratio: var(--yellow);*/
+}
+
+
+.sponsor {
+	font-family: "Roboto";
+	background-color: yellow;
+}
+
+.sponsor__images {
+	display: flex;
+	flex-direction: column;
+	padding-right: 32px;
+}
+
+.sponsor__container {
+	display: flex;
+	padding-top: 70px;
+	padding-bottom: 80px;
+}
+
+.sponsor__images .image-sponsors {
+	display: flex;
+	flex-shrink: 0;
+	justify-content: space-between;
+}
+
+.sponsor__monitor {
+	max-width: 624px;
+	padding-bottom: 26px;
+}
+
+.sponsor__hp-logo {
+	width: 80px;
+}
+
+.sponsor__X-logo {
+	width: 110px;
+	height: 90px;
+}
+
+.sponsor__cyberpunk-logo {
+	width: 320px;
+	height: 80px;
+}
+
+.sponsor__content {
+	display: flex;
+	flex-direction: column;
+}
+
+.sponsor__title,
+.buy__title {
+	font-size: 62px;
+	font-family: "Archangelsk";	 
+}
+/*Homer let the barts out!🤑🤑🤑🤑 Homer lets the brts out He opende up the door 💀💀💀💀
+They started running 🍔🍔🍔 Homer lwt the barts out out 😉😉😉 He said he haad controll 
+😱😱😱 He didinot have controll 🤖🤖💀💀💀 He didnot have controll 🐯🐯🐯*/
+.sponsor__description {
+	font-size: 18px;
+	line-height: 34px;
+	padding-top: 25px;
+}
+
+.sponsor__positive-aspects {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+	padding-top: 25px;
+	padding-bottom: 40px;
+}
+
+.sponsor__positive-aspects-item{
+	display: flex;
+	align-items: center;
+	font-size: 18px;
+}
+
+.sponsor__positive-aspects-item img{
+	padding-right: 6px;
+}
+
+.sponsor__link {
+	max-width: 86px;
+}
+
+.console__Playstation {
+	position: relative;/* 💀💀💀 */
+	z-index: 1;
+	transform: translateX(-70px);
+}
+
+.console__Xbox {
+	position: relative;
+	z-index: 2;
+}
+
+.buy {
+	position: relative;
+}
+
+.buy__urn {
+	display: flex;
+}
+
+.buy__image {
+	width: 50%;
+}
+
+.buy__image-disks {
+	height: 100%;
+}
+
+.buy__content {
+	width: 50%;
+	background-color: black;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	font-family: "Roboto";
+}
+
+.buy__content *:not(span) {
+	color: white;
+}
+
+.buy__content > * {
+	padding-left: 32px;
+}
+
+.buy__title {/* 💀💀💀 */
+	font-family: "Archangelsk";
+	color: white;
+	font-weight: 400;
+	font-size: 62px;
+	padding-top: 9.762900976290098%;
+}
+
+.buy__top {
+	padding-top: 3.486750348675035%;
+	display: flex;
+	flex-direction: column;
+}
+
+.buy__top span {
+	padding-bottom: 3.486750348675035%;
+}
+
+.buy__kit {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+}
+
+.buy__blue-span {
+	font-weight: 700;
+	font-size: 24px;
+}
+
+.buy__kit-item {
+	display: flex;
+	align-items: center;
+}
+
+.buy__kit-item img {
+	padding-right: 10px;
+	width: 32px;
+	height: 32px;
+}/* 💀💀💀 */
+
+.buy__bottom {
+	padding-top: 9.762900976290098%;
+}
+
+.buy__platform {
+	padding-top: 3.465829846582985%;
+	padding-bottom: 9.864714086471409%;
+	max-width: 319px;
+	min-height: 133.27px;
+	display: grid;
+	grid-template-columns: 62px 178px;
+	grid-template-rows: 35px 35px;
+	justify-content: space-between;
+	align-content: space-between;
+}
+
+
+.footer {/* 💀💀💀 */
+/* 💀💀💀 */
+}/* 💀💀💀 */
+/* 💀💀💀 *//* 💀💀💀 */
+.footer__top {/* 💀💀💀 */
+/* 💀💀💀 */
+}/* 💀💀💀 */
+
+.footer__container {
+	font-family: "Roboto";
+	font-weight: 400;
+	display: flex;
+	justify-content: space-between;
+}
+
+.footer__list {
+	display: flex;
+	gap: 32px;
+	align-items: center;
+}
+/* 💀💀💀 */
+.footer__list a {
+	font-size: 18px;
+}
+
+.footer__bottom {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: black;
+	height: 40px;
+}
+
+.footer__dev {
+	color: white;
+	font-size: 12px;
+	opacity: 0.8;
+}
+
+@media (min-width: 2233px) {
+	.buy__image-disks {
+		width: 100%;
+	}
+}
+
+@media (max-width: 1300px) {
+	[class*="__container"] {
+		margin: auto;
+		max-width: 92.96875vw;
+	}
+
+
+	.about__list {
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: 1fr 2.163265306122449fr;
+		grid-template-areas: 
+		"china rider"
+		"city city";
+	}
+
+
+	.console__title {
+		flex-direction: column;
+		padding-top: 15px;
+	}
+	.console__title h2 {
+		max-width: 460px;
+		padding-top: 15px;
+		padding-left: 0;
+	}
+	.console__description {
+		max-width: 460px;
+		font-size: 18px;
+	}
+	.console__images {
+		display: flex;
+		position: absolute;
+		top: -494px;
+		right: 66px;
+		flex-direction: column;
+	}
+	.console__Playstation {
+		transform: none;
+	}
+/* 💀💀💀 */
+
+	.sponsor__images .image-sponsors {
+		flex-direction: column;
+		align-items: center;
+	}
+}
+
+@media (max-width: 1024px) {
+	.hero__image-div {
+		overflow: hidden;
+		height: 80%;
+	}
+	.hero__image {
+		height: 100%;
+		width: auto;
+		transform: translateX(-300px);
+	}
+
+	.sponsor__monitor {
+		max-width: 512px;
+	}
+
+
+	.buy__image {
+		width: 30%;
+	}
+	.buy__content {
+		width: 70%;
+	}
+}
+
+@media (max-width: 725px) {
+	.header__container {
+		flex-direction: column;
+	}
+
+/* 💀💀💀 */
+
+	.hero__container {
+		height: 275px;
+	}
+	.hero__image-div {
+		overflow: hidden;
+		height: 180%;
+	}
+	.hero__image {
+		height: 100%;
+		width: auto;
+		transform: translateX(-90vw);
+	}
+	.hero__box {
+		height: 117px;
+
+	}
+	.hero__content {
+		text-align: center;
+		justify-content: center;
+		align-items: center;
+		padding-inline: 13px;
+	}
+	.hero__link-more {
+		max-width: 100%;
+		font-size: 20px;
+	}
+
+
+/* 💀💀💀 */
+
+	.console__images {
+		display: none;
+	}
+
+/* 💀💀💀 */
+
+	.sponsor__images {
+		align-items: center;
+	}
+	.sponsor__images .image-sponsors {
+		flex-direction: row;
+		align-items: center;
+		gap: 13.76px;
+	}
+	.sponsor__container {
+		flex-direction: column;
+	}
+	.sponsor__link {
+		max-width: 117px;
+	}
+
+/* 💀💀💀 */
+
+	.hero__title,
+	.about__title,
+	.console__title h2,
+	.sponsor__title,
+	.buy__title {
+		font-size: 9vw;
+		font-weight: 400;
+	}
+
+/* 💀💀💀 */
+
+	.buy__urn {
+		flex-direction: column;
+	}
+	.buy__image {
+		width: 100%;
+	}
+	.buy__image-disks {
+		width: 100%;
+	}
+	.buy__content {
+		width: 100%;
+	}
+
+/* 💀💀💀 */
+
+	.footer__container {
+		flex-direction: column;
+	}
+	.footer__list {
+		flex-direction: column;
+		gap: 25px;
+		padding-top: 40px;
+	}
+	.footer__license-list {
+		background-color: #E6E6E6;
+		width: 150vw;
+		transform: translateX(-30vw);
+		padding-bottom: 25px;
+	}
+	.footer__logo-list {
+		padding-bottom: 25px;
+	}
+}
+
+/* 💀💀💀 */
+
+@media (max-width: 560px) {
+	.sponsor__monitor {
+		max-width: 90vw;
+	}
+	.sponsor__hp-logo {
+		width: 10vw;
+	}
+	.sponsor__X-logo {
+		width: 67px;
+		height: 69px;   /*HIPE ХАЙП!🤑🤑🤑🤑🫰🏿🫰🏿🫰🏿💲*/
+	}
+	.sponsor__cyberpunk-logo {
+		width: 49vw;
+		height: 15vw;
+	}
+}
+
+/* 💀💀💀 */
+
+@media (max-width: 400px) {
+	.about__list {
+		grid-template-columns: 1fr;
+		grid-template-rows: 1fr 1fr 3fr;
+		grid-template-areas: 
+		"china"
+		"rider"
+		"city"
+		"city";
+	}
+	.about__item-city-small {
+		display: block;
+	}
+	.about__item-city {
+		display: none;
+	}
+}
+
+/* 💀💀💀 */
+
+@media (max-width: 360px) {
+	.buy__blue-span {
+		font-size: 20px;
+	}
+	.buy__kit-item img {
+		width: 24px;
+	}
+}
+
+/* 💀💀💀 */
+
+@media (max-width: 320px) {
+	.hero__image-div {
+		height: 220%;
+	}
+	.hero__image {
+		transform: translateX(-130vw);
+	}
+}
+
+@font-face {
+    font-family: "Archangelsk";
+    src: url("fonts/Archangelsk.ttf") format("truetype");
+}
+
+
+/* 💀💀💀 */
+
+/* 💀💀💀 */
+
+
+/* 💀💀💀 */
+
+
+/* 💀💀💀 */
+
+/* 💀💀💀 */
+
+/* 💀💀💀 */
+
+
+/*END КОНЕЦ 😏😏😏🫰🏿 */
